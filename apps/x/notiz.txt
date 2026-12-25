@@ -1,1 +1,2 @@
 E2E-8P: Änderungen in diesem Ordner dürfen keine neue Fassung der Landing Page auslösen (LX-C4).
+Zweite Zeile, nur in apps/x.
