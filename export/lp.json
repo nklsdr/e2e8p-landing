@@ -1,0 +1,133 @@
+{
+  "blueprint": {
+    "form": {
+      "button_label": "Zugang anfragen",
+      "fields": [
+        "email",
+        "name",
+        "company"
+      ],
+      "headline": "Jetzt Zugang anfragen",
+      "subline": "Wir speichern Ihre Angaben und melden uns per E-Mail, sobald das Abo in Ihrer Nähe verfügbar ist. Bis dahin erhalten Sie keine weiteren Nachrichten.",
+      "success_text": "Danke für Ihr Interesse. Wir haben Ihnen eine Bestätigungsmail geschickt. Bitte prüfen Sie Ihr Postfach, damit die Anmeldung abgeschlossen ist."
+    },
+    "hero": {
+      "cta_label": "Zugang anfragen",
+      "headline": "Jeden Tag Berge von Einwegtüten im Laden",
+      "layout": "split",
+      "subline": "Ein Leinenbeutel-Abo für kleine Handwerksbäckereien: monatlich geliefert und gewaschen, ohne dass Sie sich darum kümmern müssen."
+    },
+    "meta": {
+      "accent_hue": 75,
+      "address": "sie",
+      "evidence_level": "assumed",
+      "lang": "de",
+      "palette": "sand",
+      "tone": "sachlich"
+    },
+    "sections": [
+      {
+        "cards": [
+          {
+            "body": "Sie prüfen den Vorrat, bestellen nach, und trotzdem fehlt die passende Größe, wenn der Andrang groß ist. Die Beschaffung läuft nebenbei und wird schnell zur Last.",
+            "icon": "repeat",
+            "title": "Ständig neue Tüten bestellen"
+          },
+          {
+            "body": "Kunden nehmen die Tüte mit, zu Hause wird sie weggeworfen. Im Laden türmt sich der Abfall, und die Entsorgung kostet Geld, das an anderer Stelle fehlt.",
+            "icon": "scatter",
+            "title": "Viele Tüten landen im Müll"
+          },
+          {
+            "body": "Wer auf Mehrweg setzt, muss die Beutel selbst waschen und trocknen. In der Backstube fehlt dafür die Zeit, also bleiben sie liegen oder werden gar nicht erst genutzt.",
+            "icon": "clock",
+            "title": "Waschen bleibt an Ihnen hängen"
+          }
+        ],
+        "headline": "Die Tütenfrage kostet Sie jeden Tag Zeit und Nerven",
+        "label": "Was im Alltag auffällt",
+        "type": "problem"
+      },
+      {
+        "headline": "Was andere offenlassen und wie wir es angehen",
+        "label": "Der Unterschied",
+        "rows": [
+          {
+            "common": "Mehrwegbeutel müssen Sie selbst besorgen, waschen und lagern.",
+            "ours": "Sie bekommen die Beutel monatlich geliefert und gewaschen zurück."
+          },
+          {
+            "common": "Einweglösungen sparen die Wäsche, verursachen aber laufend Abfall.",
+            "ours": "Leinenbeutel laufen im Kreis, statt im Müll zu landen."
+          },
+          {
+            "common": "Die passende Menge für kleine Filialen wird selten mitgedacht.",
+            "ours": "Die Lieferung richtet sich nach Ihrem Bedarf, nicht nach Mindestmengen."
+          }
+        ],
+        "type": "differentiation"
+      },
+      {
+        "headline": "Vom Eintragen bis zum gewaschenen Beutel",
+        "label": "So läuft es ab",
+        "steps": [
+          {
+            "body": "Wir melden uns bei Ihnen, sobald das Abo in Ihrer Region startet. Bis dahin passiert nichts weiter.",
+            "title": "Sie tragen sich in die Warteliste ein"
+          },
+          {
+            "body": "Gemeinsam legen wir fest, wie viele Beutel Sie monatlich brauchen und wann geliefert wird.",
+            "title": "Wir stimmen Menge und Rhythmus ab"
+          },
+          {
+            "body": "Die gebrauchten Beutel gehen zurück, die frischen kommen gewaschen und einsatzbereit in den Laden.",
+            "title": "Sie erhalten die Beutel gewaschen"
+          }
+        ],
+        "type": "how_it_works"
+      },
+      {
+        "bullets": [
+          "Sie führen eine Bäckerei mit einer bis drei Filialen und wenig Personal.",
+          "Sie haben schon über Mehrweg nachgedacht, aber die Wäsche schreckt Sie ab.",
+          "Sie ärgern sich über den Tütenberg und die Kosten für Einwegtüten.",
+          "Sie möchten Ihren Kunden etwas Handfestes anbieten, ohne mehr Aufwand.",
+          "Sie suchen eine Lösung, die in Ihren Alltag passt, nicht umgekehrt."
+        ],
+        "headline": "Sie erkennen sich in einer dieser Situationen wieder?",
+        "label": "Für wen das gedacht ist",
+        "type": "audience"
+      },
+      {
+        "headline": "Was Sie vor dem Eintragen wissen sollten",
+        "items": [
+          {
+            "a": "Das Abo ist noch in der Prüfung. Wir haben weder Starttermin noch Preis. Wer sich einträgt, erfährt zuerst, wenn es konkret wird, und kann dann entscheiden.",
+            "q": "Wann startet das Abo und was kostet es?"
+          },
+          {
+            "a": "Nein. Die Warteliste ist unverbindlich. Sie geben nur Ihre E-Mail-Adresse an, damit wir Sie informieren können. Ein Vertrag entsteht nicht.",
+            "q": "Muss ich mich mit dem Eintragen zu etwas verpflichten?"
+          },
+          {
+            "a": "Wir nutzen sie ausschließlich, um Sie über den Start des Abos zu informieren. Eine Weitergabe an Dritte findet nicht statt. Sie können sich jederzeit wieder austragen.",
+            "q": "Was passiert mit meinen Daten?"
+          },
+          {
+            "a": "Das hängt von Ihrem Verkauf ab. Eine genaue Zahl nennen wir, sobald das Abo steht. Bis dahin können Sie uns Ihren ungefähren Bedarf im Anmeldeformular mitteilen.",
+            "q": "Wie viele Beutel brauche ich für meine Bäckerei?"
+          }
+        ],
+        "label": "Häufige Fragen",
+        "type": "faq"
+      }
+    ]
+  },
+  "connector": "lp-c-1",
+  "exported_at": "2026-12-25T12:41:54.226078+00:00",
+  "format": "lp-export-1",
+  "label": "A",
+  "mode": "connected",
+  "page_id": "45ece2a5-28eb-4573-8912-9a12c5bc3266",
+  "variant_id": "dd284146-4214-4b5e-a5d0-fdb3d13bb736"
+}

@@ -1,0 +1,26 @@
+Deine Landing Page zum Weiterbetreiben
+======================================
+
+Diese Seite ist mit Coriginals verbunden. Anmeldungen, Besuche und Vergleiche laufen weiter über Coriginals,
+auch wenn die Seite auf deinem eigenen Webspace liegt.
+
+So geht es weiter
+-----------------
+1. Lade alle Dateien dieses Ordners auf deinen Webspace (z. B. per FTP oder bei Netlify, Vercel, GitHub Pages).
+2. Trage in Coriginals unter „Fassungen" die Adresse ein, unter der die Seite jetzt läuft
+   („Die Seite läuft woanders"). Erst danach nimmt Coriginals Anmeldungen von dort an.
+
+Was du ändern darfst
+--------------------
+- Alle Texte, Farben, Bilder und die Gestaltung.
+
+Was drin bleiben muss
+---------------------
+- Die Zeile mit `/e/c.js` am Ende der Datei index.html. Sie zählt Besuche und schickt die Anmeldung.
+- Das Formular mit `data-lp-form="signup"` und dem Einwilligungstext. Der Wortlaut ist der Nachweis deiner
+  Einwilligung (Art. 7 DSGVO) — bitte nicht umformulieren.
+- Die Links zu Impressum und Datenschutz.
+- Die Markierungen `data-lp-section` und `data-lp-slot`. Sie sind unsichtbar; mit ihnen lernt Coriginals aus
+  deiner Seite und kann Texte testen.
+
+Fragen? In Coriginals im Bereich „Landing Page".
